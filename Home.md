@@ -7,6 +7,6 @@ https://aibolem.github.io/paintbynumbersgenerator/
 ](https://aibolem.github.io/paintbynumbersgenerator/)
 
 
-# map$₽ed SVg $₿
+# To₽øgrafi© map$₽ed SVg $₿Д/DBg
 
 ![mapped SVg](https://raw.githubusercontent.com/aibolem/paintbynumbersgenerator/3dd814b7ac7c6d9e14bb472a3a0e426155fe778b/src-cli/susan_bernard_mapped.svg)
