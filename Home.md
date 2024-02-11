@@ -1,5 +1,7 @@
 Welcome to the paintbynumbersgenerator wiki!
 
+https://github.com/aibolem/paintbynumbersgenerator/
+
 https://aibolem.github.io/paintbynumbersgenerator/
 
 alternative
