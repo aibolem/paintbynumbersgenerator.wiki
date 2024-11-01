@@ -1,8 +1,11 @@
-Welcome to the paintbynumbersgenerator wiki!
+[Welcome to the paintbynumbersgenerator wiki!
+](https://github.com/aibolem/paintbynumbersgenerator/wiki/)
 
-https://github.com/aibolem/paintbynumbersgenerator/
 
 https://aibolem.github.io/paintbynumbersgenerator/
+
+
+![image](https://github.com/user-attachments/assets/89ebe1ee-62e1-443e-b11f-49e0f8b2fe24)
 
 alternative
 
