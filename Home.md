@@ -1,5 +1,6 @@
-[Welcome to the paintbynumbersgenerator wiki!
-](https://github.com/aibolem/paintbynumbersgenerator/wiki/)
+[Welcome to the paintbynumbersgenerator wiki!](https://github.com/aibolem/paintbynumbersgenerator/wiki/)
+
+ერაკოლია (ოზი ozzy) ბინარული 
 
 ![paintbynumbars.svg](https://raw.githubusercontent.com/aibolem/paintbynumbersgenerator/adc73e3f083788d5d92b60bc02a49eb3a7f6e676/styles/example_images/paintbynumbars.svg)
 
